@@ -1,6 +1,6 @@
 # House of Hospitality
 
-Een website die ik voor school heb gemaakt voor **House of Hospitality**. Het doel van de website is om mensen te informeren en enthousiast te maken voor een feestelijke jubileumbijeenkomst.
+Een website die wij als team voor school hebben gemaakt voor **House of Hospitality**. Het doel van de website is om mensen te informeren en enthousiast te maken voor een feestelijke jubileumbijeenkomst.
 
 ## Over het project
 
@@ -51,6 +51,6 @@ HOUSE-OF-HOSPITALITY/
 
 De website past zich aan verschillende schermformaten aan. Op kleinere schermen worden onder andere de informatiekaarten en footer onder elkaar weergegeven.
 
-## Auteur
+## Team
 
-Gemaakt door Dylan als schoolproject.
+Gemaakt door een team als schoolproject.
